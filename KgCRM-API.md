@@ -4,7 +4,7 @@
   <li>Предоставьте IP адреса серверов с которых будут отправляться лиды для добавления в вайтлист</li>
   <li>Придумайте юзернейм для своего аффилейта[ов] в формате Источник_Команда_Язык, например: Google_DreamTeam_EN</li>
   <li>Запросите токен доступа</li>
-  <li>Отправьте POST запрос на эндпоинт <code>https://crm.cryptokg.org/api/v2/clients/create</code> в формате JSON, как показано ниже</li>
+  <li>Отправьте POST запрос на эндпоинт <code>https://kgcrm.org/api/v2/clients/create</code> в формате JSON, как показано ниже</li>
 </ol>
 <div>
 <pre class="notranslate"><code>
@@ -60,7 +60,7 @@
 <p>try {
 &nbsp; $curl = curl_init();</p>
 <p>&nbsp; curl_setopt_array($curl, [
-&nbsp; &nbsp; CURLOPT_URL =&gt; "https://crm.cryptokg.org/api/v2/clients/create",
+&nbsp; &nbsp; CURLOPT_URL =&gt; "https://kgcrm.org/api/v2/clients/create",
 &nbsp; &nbsp; CURLOPT_RETURNTRANSFER =&gt; true,
 &nbsp; &nbsp; CURLOPT_ENCODING =&gt; '',
 &nbsp; &nbsp; CURLOPT_MAXREDIRS =&gt; 10,
@@ -102,9 +102,9 @@
 
 
 <h3>Запрос статусов лидов</h3>
-<p>Отправьте GET запрос на эндпоинт <code>https://crm.cryptokg.org/api/v2/leads</code> с параметрами: <code>token</code>, <code>from</code>, <code>to</code>. Также можно указать количество клиентов на страницу с помощью параметра <code>per_page</code> и номер страницы - параметр <code>page</code> Если параметр <code>to</code> не указан, то в результате будут все записи до текущего момента</p>
+<p>Отправьте GET запрос на эндпоинт <code>https://kgcrm.org/api/v2/leads</code> с параметрами: <code>token</code>, <code>from</code>, <code>to</code>. Также можно указать количество клиентов на страницу с помощью параметра <code>per_page</code> и номер страницы - параметр <code>page</code> Если параметр <code>to</code> не указан, то в результате будут все записи до текущего момента</p>
 <h4><a id="user-content-пример" class="anchor" aria-hidden="true" href="#пример"></a>Пример:</h4>
-<code>https://crm.cryptokg.org/api/v2/leads?token=abcoz5egy8kmjtrslb67a5&amp;from=2022-10-01&amp;to=2022-11-01&amp;per_page=50&amp;page=1</code>
+<code>https://kgcrm.org/api/v2/leads?token=abcoz5egy8kmjtrslb67a5&amp;from=2022-10-01&amp;to=2022-11-01&amp;per_page=50&amp;page=1</code>
 <p>Ответ будет содержать имена и статусы клиентов, был ли депозит и дата депозита</p>
 
 
